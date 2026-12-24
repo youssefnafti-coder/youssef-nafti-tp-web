@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h2>My Portfolio</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="themeButton">Dark Mode</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home">
+            <img src="image/me.jpeg" alt="My personal photo">
+
+            <h1>Hello, I'm youssef nafti</h1>
+            <p>business computing Student at ESEN Manouba.</p>
+            <p>wantting to acheive success</p>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+
+            <article>
+                <h3>ESEN Manouba</h3>
+                <p>business computing — [2026/2027]</p>
+            </article>
+
+            <article>
+                <h3>Previous University</h3>
+                <p>ISAEG Gafsa — business computing</p>
+            </article>
+
+            <article>
+                <h3>Baccalaureate</h3>
+                <p>Computer Science — [2025]</p>
+            </article>
+        </section>
+
+        <section id="experience">
+            <h2>Experience</h2>
+            <p>creating individual web pages ,creating and designing website</p>
+        </section>
+
+        <section id="skills">
+            <h2>My Skills</h2>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>SQL</li>
+                <li>Database Management</li>
+            </ul>
+
+            <button id="skillsButton">Show More</button>
+
+            <p id="extraSkills" class="hidden">
+                [Add other skills here.]
+            </p>
+        </section>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <article>
+                <h3>Personal Portfolio</h3>
+                <p>A website presenting my profile and skills.</p>
+            </article>
+
+            <article>
+                <h3>restaurent website</h3>
+                <p>other small projects</p>
+            </article>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form id="contactForm">
+
+                <label for="name">Name:</label>
+                <input type="text" id="name">
+
+                <label for="email">Email:</label>
+                <input type="email" id="email">
+
+                <label for="message">Message:</label>
+                <textarea id="message"></textarea>
+
+                <button type="submit">Send Message</button>
+
+                <p id="formMessage"></p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 My Personal Portfolio</p>
+    </footer>
+
+</body>
+</html>
